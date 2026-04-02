@@ -1,0 +1,28 @@
+.container {
+  background: var(--card-bg, rgba(255, 255, 255, 0.7)); 
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid var(--card-border, rgba(255, 255, 255, 1));
+  box-shadow: 0 20px 40px var(--card-shadow, rgba(148, 163, 184, 0.15));
+  border-radius: 24px;
+  padding: 40px 30px;
+  max-width: 340px;
+  margin: 0 auto;
+  transition: all 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  text-align: center;
+}
+
+.container:hover {
+  transform: translateY(-8px) scale(1.02);
+  box-shadow: 0 30px 60px var(--card-shadow, rgba(148, 163, 184, 0.25));
+}
+
+.title {
+  font-weight: 800;
+  color: var(--text-primary, #f97316);
+  margin: 0 0 16px 0;
+  font-size: 1.75rem;
+  letter-spacing: -0.5px;
+  transition: color 0.6s ease;
+}
